@@ -1,0 +1,1201 @@
+cgpa,internships,branch,skills,skill_count,salary_lpa,placement_status
+7.55,0.0,EEE,,5,,Not Placed
+6.0,1.0,EEE,"SQL, Python, AI/ML",3,,Not Placed
+8.06,0.0,EEE,AI/ML,1,,Not Placed
+8.28,0.0,CIVIL,"Java, Data Science, SQL",6,,Not Placed
+4.96,3.0,EEE,"AI/ML, Web Development",2,6.6,Placed
+5.7,1.0,MECH,"AI/ML, SQL, Data Science",3,,Not Placed
+7.35,1.0,CSE,"Web Development, Java, AI/ML",5,,Not Placed
+6.84,0.0,CSE,"SQL, Python, AI/ML",5,,Not Placed
+7.18,1.0,EEE,Python,1,9.04,Placed
+6.22,1.0,CIVIL,"Python, SQL, Web Development",3,6.22,Placed
+,2.0,ECE,AI/ML,1,,Not Placed
+8.09,0.0,EEE,"Web Development, Data Science, AI/ML",5,7.49,Placed
+7.28,3.0,AIML,"Python, SQL, Data Science",3,,Not Placed
+8.5,3.0,ECE,"SQL, Java, Web Development",5,7.87,Placed
+7.74,0.0,MECH,AI/ML,1,,Not Placed
+6.21,0.0,EEE,"AI/ML, Data Science, Web Development",4,8.56,Placed
+7.62,0.0,CSE,"Java, Data Science, Python",6,6.84,Placed
+6.1,2.0,CIVIL,SQL,1,9.19,Placed
+8.21,0.0,CIVIL,"Python, Java",2,,Not Placed
+7.14,3.0,ECE,"Data Science, Web Development",2,8.62,Placed
+6.99,2.0,ECE,"Data Science, SQL, Python",4,,Not Placed
+6.42,3.0,EEE,"Java, Web Development, Python",6,,Not Placed
+8.61,1.0,MECH,"Java, Data Science, Python",4,8.29,Placed
+7.02,4.0,ECE,"Data Science, Python, Web Development",3,10.49,Placed
+6.71,0.0,CSE,"Java, SQL, Python",4,,Not Placed
+6.8,1.0,CSE,"Data Science, Web Development, SQL",3,,Not Placed
+7.81,1.0,MECH,"SQL, Python, Data Science",4,,Not Placed
+7.62,3.0,MECH,"Java, SQL",2,8.29,Placed
+7.67,2.0,MECH,"AI/ML, Web Development, Data Science",5,,Not Placed
+7.7,2.0,CSE,AI/ML,1,8.45,Placed
+9.66,0.0,AIML,"Python, Data Science, Web Development",3,8.94,Placed
+6.73,4.0,ECE,"AI/ML, SQL, Java",6,5.98,Placed
+6.61,1.0,AIML,SQL,1,,Not Placed
+6.26,1.0,ECE,"Python, Java",2,6.89,Placed
+7.91,4.0,EEE,Data Science,1,7.61,Placed
+8.5,1.0,AIML,"Java, Python",2,,Not Placed
+7.07,1.0,CSE,"Web Development, Java, AI/ML",5,6.37,Placed
+6.23,2.0,ECE,"Python, AI/ML",2,5.42,Placed
+6.25,0.0,MECH,"SQL, Data Science, Web Development",6,,Not Placed
+7.95,1.0,EEE,Python,1,,Not Placed
+8.05,0.0,AIML,"Python, Java",2,,Not Placed
+7.82,0.0,AIML,"SQL, Python, Java",6,8.62,Placed
+6.43,3.0,EEE,"SQL, Python, Java",6,7.76,Placed
+7.47,2.0,AIML,"Web Development, AI/ML, Data Science",4,8.29,Placed
+7.33,1.0,CIVIL,"AI/ML, SQL",2,,Not Placed
+7.45,1.0,CIVIL,"SQL, Web Development, Java",5,,Not Placed
+8.2,1.0,CSE,"AI/ML, SQL",2,,Not Placed
+7.46,2.0,CIVIL,"Data Science, Web Development, AI/ML",6,7.28,Placed
+7.98,3.0,CSE,"Web Development, Data Science, AI/ML",6,6.26,Placed
+,3.0,ECE,"Web Development, SQL",2,8.19,Placed
+7.53,1.0,MECH,"SQL, Python, Data Science",3,6.86,Placed
+7.93,1.0,AIML,"AI/ML, Python, Java",3,7.85,Placed
+5.52,1.0,AIML,"Java, SQL, Python",4,,Not Placed
+6.83,2.0,CSE,"Java, AI/ML, Python",5,8.0,Placed
+6.66,1.0,MECH,"Web Development, SQL, Python",3,,Not Placed
+,2.0,CSE,"Java, SQL, Python",3,6.91,Placed
+6.88,2.0,ECE,"SQL, Python, Web Development",4,,Not Placed
+8.92,1.0,ECE,"AI/ML, SQL, Web Development",5,,Not Placed
+6.2,1.0,CIVIL,"Data Science, Java, Web Development",5,,Not Placed
+8.31,1.0,CIVIL,"Python, AI/ML, SQL",4,8.58,Placed
+5.26,0.0,MECH,"Java, SQL, Web Development",3,,Not Placed
+6.81,0.0,MECH,"Java, Web Development",2,7.87,Placed
+7.39,2.0,EEE,"SQL, Web Development",2,5.89,Placed
+7.87,1.0,ECE,"Java, SQL, Python",4,7.16,Placed
+8.02,0.0,CSE,"AI/ML, SQL, Python",3,,Not Placed
+8.11,2.0,CIVIL,"Data Science, SQL",2,8.84,Placed
+6.8,2.0,ECE,"Web Development, Data Science, Java",3,,Not Placed
+6.67,1.0,ECE,"SQL, Python",2,,Not Placed
+8.19,3.0,CSE,"SQL, Web Development",2,8.75,Placed
+6.98,3.0,AIML,"Java, SQL, Data Science",3,6.84,Placed
+5.73,2.0,EEE,"Web Development, AI/ML",2,,Not Placed
+5.9,2.0,ECE,SQL,1,,Not Placed
+6.14,0.0,EEE,"SQL, AI/ML, Python",3,,Not Placed
+7.77,3.0,AIML,"SQL, Java, Web Development",6,8.89,Placed
+7.36,1.0,CSE,Web Development,1,,Not Placed
+7.99,3.0,CIVIL,"Web Development, SQL, Data Science",5,,Not Placed
+6.71,2.0,ECE,"Web Development, Java",2,7.16,Placed
+7.38,0.0,ECE,"AI/ML, Java, SQL",4,6.39,Placed
+7.92,0.0,AIML,SQL,1,7.64,Placed
+6.84,2.0,EEE,"AI/ML, Web Development",2,6.76,Placed
+7.73,2.0,EEE,"Java, Web Development, AI/ML",5,7.14,Placed
+6.44,0.0,ECE,"AI/ML, Web Development, SQL",4,7.81,Placed
+6.78,2.0,CIVIL,"AI/ML, SQL, Python",6,9.06,Placed
+6.76,3.0,CIVIL,Data Science,1,,Not Placed
+5.82,1.0,AIML,Web Development,1,,Not Placed
+7.76,1.0,EEE,"Data Science, Python",2,,Not Placed
+6.66,0.0,CIVIL,Python,1,,Not Placed
+7.21,2.0,ECE,"Java, AI/ML",2,,Not Placed
+7.75,1.0,CSE,Web Development,1,6.51,Placed
+7.71,3.0,CSE,"AI/ML, Web Development, SQL",3,,Not Placed
+7.97,1.0,MECH,"Python, SQL, Data Science",3,5.22,Placed
+7.09,2.0,CIVIL,"Java, AI/ML, Python",6,6.33,Placed
+6.71,,CSE,"SQL, AI/ML, Python",3,,Not Placed
+7.11,0.0,EEE,"Web Development, AI/ML, Java",4,,Not Placed
+5.26,2.0,ECE,Data Science,1,,Not Placed
+5.54,1.0,AIML,"Python, Java, Data Science",3,,Not Placed
+5.68,2.0,EEE,"Web Development, AI/ML",2,8.82,Placed
+6.05,4.0,CIVIL,"Web Development, AI/ML, Python",4,8.53,Placed
+7.66,4.0,AIML,"AI/ML, Data Science, SQL",6,5.87,Placed
+6.16,3.0,CSE,"Data Science, AI/ML, Web Development",3,8.29,Placed
+6.77,0.0,ECE,"AI/ML, SQL",2,,Not Placed
+8.69,2.0,AIML,"AI/ML, Python",2,7.86,Placed
+6.79,3.0,MECH,"Python, Web Development",2,7.61,Placed
+8.05,1.0,EEE,Java,1,,Not Placed
+6.13,0.0,CSE,"AI/ML, Data Science",2,,Not Placed
+6.96,3.0,ECE,Python,1,,Not Placed
+6.11,1.0,MECH,Python,1,,Not Placed
+6.81,2.0,ECE,"Web Development, SQL, Python",3,6.52,Placed
+8.17,4.0,EEE,SQL,1,6.82,Placed
+5.21,2.0,AIML,"SQL, Java",2,,Not Placed
+7.7,1.0,AIML,"Python, Data Science, Web Development",5,,Not Placed
+7.47,1.0,CSE,"Data Science, Python, SQL",4,5.15,Placed
+6.52,1.0,CSE,"Data Science, Python, Java",4,,Not Placed
+5.54,0.0,CSE,"Web Development, AI/ML, Python",3,8.71,Placed
+7.28,2.0,EEE,"Web Development, Java, SQL",3,,Not Placed
+6.59,3.0,CSE,"Data Science, Python",2,7.83,Placed
+7.47,1.0,EEE,AI/ML,1,4.6,Placed
+7.23,1.0,CIVIL,"Python, Data Science",2,,Not Placed
+9.04,3.0,MECH,"Java, Web Development",2,8.4,Placed
+6.92,0.0,EEE,"Java, SQL, Data Science",5,6.24,Placed
+6.02,1.0,CSE,"Java, AI/ML, Data Science",4,7.31,Placed
+7.41,1.0,ECE,Data Science,1,7.68,Placed
+7.45,2.0,CIVIL,AI/ML,1,,Not Placed
+8.76,0.0,ECE,"Data Science, AI/ML, Python",3,,Not Placed
+8.16,2.0,MECH,"SQL, AI/ML",2,9.46,Placed
+7.61,1.0,MECH,"Java, SQL, Web Development",5,,Not Placed
+8.88,2.0,AIML,"Data Science, Web Development, AI/ML",3,6.88,Placed
+5.83,0.0,CSE,Data Science,1,6.59,Placed
+,1.0,CSE,"Data Science, AI/ML, Python",4,,Not Placed
+6.13,1.0,AIML,"Data Science, Web Development, Java",3,5.44,Placed
+6.75,0.0,AIML,"Data Science, SQL",2,,Not Placed
+5.62,0.0,EEE,"Python, Java",2,,Not Placed
+7.93,0.0,EEE,"SQL, Data Science, Java",6,7.75,Placed
+6.94,1.0,ECE,"Java, Data Science",2,,Not Placed
+,0.0,MECH,Web Development,1,,Not Placed
+6.03,3.0,MECH,"Data Science, SQL, Java",3,,Not Placed
+7.56,1.0,MECH,"AI/ML, Data Science, Python",4,5.59,Placed
+8.16,2.0,CIVIL,"SQL, Java, Web Development",3,8.5,Placed
+9.5,4.0,ECE,"Java, SQL, Data Science",4,10.92,Placed
+10.0,0.0,MECH,"AI/ML, Web Development, Java",3,,Not Placed
+7.68,2.0,ECE,"Web Development, AI/ML, Java",5,5.91,Placed
+6.06,3.0,AIML,"SQL, Web Development, Java",3,5.71,Placed
+4.75,,CSE,"AI/ML, Java, Data Science",3,,Not Placed
+7.51,1.0,CSE,"Web Development, Data Science",2,7.7,Placed
+6.27,1.0,CIVIL,"Data Science, AI/ML, SQL",4,,Not Placed
+6.72,0.0,AIML,SQL,1,,Not Placed
+6.5,2.0,CIVIL,"Data Science, Web Development, AI/ML",4,,Not Placed
+7.04,4.0,MECH,"SQL, Java",2,6.8,Placed
+8.43,4.0,ECE,"Python, Data Science, AI/ML",6,8.04,Placed
+7.38,0.0,CIVIL,"SQL, Java, Web Development",3,,Not Placed
+7.02,2.0,CIVIL,"AI/ML, Data Science, Java",3,6.27,Placed
+6.01,1.0,CIVIL,"Web Development, AI/ML",2,,Not Placed
+5.27,3.0,ECE,"Web Development, Python, Data Science",3,,Not Placed
+,0.0,AIML,"AI/ML, Data Science",2,7.92,Placed
+7.14,3.0,CSE,"SQL, Web Development",2,7.68,Placed
+9.23,3.0,CIVIL,"AI/ML, Data Science, SQL",6,,Not Placed
+7.35,0.0,CIVIL,AI/ML,1,6.77,Placed
+8.33,0.0,EEE,"Web Development, AI/ML, Python",4,,Not Placed
+6.63,3.0,CSE,"Web Development, Python, Data Science",6,7.99,Placed
+5.84,0.0,MECH,Web Development,1,10.46,Placed
+6.09,2.0,AIML,Data Science,1,,Not Placed
+6.37,3.0,EEE,"SQL, Python, AI/ML",6,7.4,Placed
+9.65,2.0,EEE,"Java, Python, AI/ML",3,7.36,Placed
+6.26,1.0,CSE,"Web Development, Java, AI/ML",4,,Not Placed
+8.16,1.0,CSE,"Data Science, SQL",2,,Not Placed
+6.16,0.0,CSE,SQL,1,7.84,Placed
+8.27,4.0,CIVIL,"AI/ML, SQL, Java",3,,Not Placed
+7.64,1.0,CIVIL,"AI/ML, Data Science",2,,Not Placed
+7.02,0.0,ECE,"Python, Data Science, AI/ML",4,,Not Placed
+7.15,1.0,ECE,Web Development,1,8.43,Placed
+6.45,4.0,ECE,"AI/ML, Java, Python",3,8.13,Placed
+7.71,0.0,ECE,"Python, AI/ML, Web Development",3,7.12,Placed
+6.68,3.0,EEE,"AI/ML, Data Science, Web Development",3,,Not Placed
+5.79,2.0,ECE,"AI/ML, Java, Web Development",4,,Not Placed
+5.73,3.0,EEE,"AI/ML, Java",2,,Not Placed
+7.4,4.0,ECE,"Python, Data Science",2,,Not Placed
+9.02,3.0,EEE,"AI/ML, Python",2,,Not Placed
+7.38,3.0,CIVIL,"SQL, AI/ML, Web Development",5,,Not Placed
+7.06,0.0,AIML,Web Development,1,,Not Placed
+7.53,2.0,CSE,"AI/ML, Web Development, Python",3,,Not Placed
+8.7,2.0,EEE,"Python, Data Science, Web Development",3,,Not Placed
+7.45,2.0,CSE,"Data Science, Java",2,7.34,Placed
+6.73,3.0,AIML,"SQL, Data Science, Web Development",4,8.88,Placed
+8.47,4.0,MECH,Python,1,6.59,Placed
+7.69,2.0,ECE,"Data Science, Python, Java",3,,Not Placed
+8.97,1.0,EEE,SQL,1,7.8,Placed
+7.41,1.0,MECH,"Data Science, SQL, Python",5,10.33,Placed
+5.79,1.0,CSE,"AI/ML, Python, Web Development",6,,Not Placed
+5.63,1.0,ECE,Python,1,,Not Placed
+9.1,1.0,CSE,Python,1,,Not Placed
+9.18,0.0,ECE,Web Development,1,,Not Placed
+6.99,0.0,AIML,"Java, Python, AI/ML",4,,Not Placed
+6.76,2.0,CIVIL,Web Development,1,,Not Placed
+8.88,1.0,AIML,"Data Science, Python",2,7.38,Placed
+5.93,3.0,AIML,"Web Development, Java, AI/ML",5,5.16,Placed
+6.17,2.0,CSE,"Data Science, Web Development, Python",3,7.25,Placed
+7.94,0.0,CSE,"AI/ML, SQL",2,8.64,Placed
+6.75,0.0,AIML,Python,1,7.17,Placed
+7.19,0.0,AIML,"Web Development, Data Science, SQL",3,,Not Placed
+7.01,4.0,MECH,"SQL, AI/ML, Data Science",4,8.67,Placed
+7.59,0.0,CIVIL,"Web Development, Python, AI/ML",6,,Not Placed
+8.82,1.0,CIVIL,"AI/ML, Java",2,,Not Placed
+7.3,3.0,CIVIL,"Python, Java",2,7.13,Placed
+7.94,4.0,CIVIL,AI/ML,1,,Not Placed
+4.84,1.0,ECE,"Web Development, Data Science",2,,Not Placed
+7.14,0.0,ECE,"Web Development, Java",2,7.4,Placed
+6.23,0.0,EEE,"Web Development, SQL, AI/ML",3,,Not Placed
+5.8,0.0,AIML,"Java, Web Development, Data Science",6,7.54,Placed
+6.19,0.0,EEE,Python,1,5.77,Placed
+6.82,2.0,CIVIL,Web Development,1,,Not Placed
+8.25,3.0,AIML,SQL,1,7.77,Placed
+5.67,2.0,MECH,"Web Development, Java, Python",3,8.24,Placed
+7.24,2.0,CIVIL,Web Development,1,,Not Placed
+6.64,0.0,EEE,"Python, SQL, Data Science",4,,Not Placed
+6.82,2.0,ECE,"Data Science, Java, Python",4,7.23,Placed
+8.35,2.0,AIML,"Data Science, AI/ML, SQL",5,8.87,Placed
+7.82,3.0,AIML,Data Science,1,5.77,Placed
+8.74,3.0,AIML,Python,1,,Not Placed
+7.02,1.0,MECH,"Java, Data Science, Web Development",5,5.84,Placed
+6.4,0.0,EEE,"Python, Web Development",2,,Not Placed
+6.94,1.0,AIML,AI/ML,1,,Not Placed
+7.48,1.0,EEE,"Python, Data Science, SQL",6,7.32,Placed
+7.4,3.0,MECH,"AI/ML, Java, Python",3,7.49,Placed
+5.95,1.0,CSE,SQL,1,7.39,Placed
+7.3,2.0,CSE,"Web Development, Data Science",2,8.22,Placed
+7.46,2.0,CIVIL,"Python, Data Science, SQL",4,9.08,Placed
+10.0,0.0,MECH,"SQL, Web Development",2,,Not Placed
+9.36,1.0,EEE,"Data Science, AI/ML, Web Development",6,8.45,Placed
+6.22,2.0,CIVIL,Java,1,,Not Placed
+6.87,2.0,EEE,"Data Science, Python, Java",3,,Not Placed
+5.52,1.0,EEE,"Data Science, SQL, AI/ML",4,,Not Placed
+6.52,1.0,AIML,"Data Science, Web Development, Java",3,7.78,Placed
+7.56,2.0,MECH,"Web Development, AI/ML, Python",3,6.94,Placed
+8.59,0.0,MECH,Python,1,,Not Placed
+6.36,3.0,AIML,"Web Development, Data Science, SQL",3,8.2,Placed
+6.45,0.0,MECH,Java,1,,Not Placed
+4.73,0.0,MECH,"Web Development, Python, Data Science",6,,Not Placed
+7.01,1.0,CSE,"Data Science, SQL, Web Development",4,,Not Placed
+5.98,1.0,CSE,"AI/ML, Web Development, Python",3,7.02,Placed
+6.59,1.0,EEE,"Java, Python, SQL",3,3.25,Placed
+6.19,1.0,EEE,"Data Science, Java",2,,Not Placed
+7.09,4.0,EEE,"Python, SQL, Data Science",6,7.5,Placed
+5.18,1.0,ECE,"Python, SQL",2,,Not Placed
+5.51,1.0,CIVIL,"SQL, AI/ML",2,,Not Placed
+9.65,1.0,ECE,"Data Science, SQL",2,,Not Placed
+5.72,0.0,AIML,"Data Science, Java",2,,Not Placed
+5.94,2.0,CSE,"Web Development, Data Science, Java",4,,Not Placed
+9.31,1.0,CIVIL,"AI/ML, Python",2,7.07,Placed
+10.0,2.0,MECH,"SQL, Data Science, AI/ML",6,9.08,Placed
+5.85,0.0,ECE,"Web Development, Java, Data Science",3,,Not Placed
+6.78,4.0,AIML,"Data Science, Web Development",2,8.93,Placed
+7.59,1.0,CSE,Data Science,1,9.02,Placed
+9.19,3.0,CSE,"Python, Web Development, SQL",5,7.8,Placed
+6.07,1.0,CSE,"Python, Data Science, Java",3,7.22,Placed
+6.92,0.0,EEE,SQL,1,,Not Placed
+8.09,3.0,AIML,"Java, AI/ML, SQL",4,,Not Placed
+7.7,2.0,CSE,"Data Science, AI/ML, Web Development",3,7.14,Placed
+6.77,2.0,AIML,"SQL, AI/ML, Web Development",4,,Not Placed
+7.05,1.0,MECH,"AI/ML, Java, SQL",4,8.82,Placed
+5.62,2.0,ECE,"SQL, Data Science, Python",6,,Not Placed
+6.93,3.0,CSE,"Data Science, SQL, Java",6,6.07,Placed
+6.89,2.0,MECH,"AI/ML, Web Development, SQL",3,,Not Placed
+7.47,1.0,ECE,"Python, SQL, Data Science",4,5.52,Placed
+6.56,2.0,AIML,"Java, Python, Data Science",5,7.5,Placed
+7.74,2.0,MECH,"Data Science, Java, Python",6,8.07,Placed
+8.36,4.0,CIVIL,"SQL, AI/ML, Data Science",6,,Not Placed
+7.38,1.0,EEE,"AI/ML, Python, Web Development",3,,Not Placed
+7.6,1.0,CSE,"Data Science, Java, Python",3,,Not Placed
+7.26,3.0,AIML,"Python, Web Development, SQL",3,8.12,Placed
+7.2,1.0,EEE,Data Science,1,,Not Placed
+6.37,,CIVIL,"Data Science, Web Development, AI/ML",3,,Not Placed
+7.56,1.0,CIVIL,"Web Development, SQL",2,8.05,Placed
+7.09,0.0,CIVIL,"SQL, Data Science, Web Development",4,,Not Placed
+9.61,2.0,MECH,"Data Science, AI/ML, Web Development",4,,Not Placed
+9.01,0.0,EEE,"Java, Web Development, AI/ML",5,8.47,Placed
+7.64,0.0,EEE,"AI/ML, Data Science, SQL",6,,Not Placed
+6.32,2.0,MECH,"Web Development, AI/ML, Java",6,7.06,Placed
+5.92,2.0,MECH,"Python, Java",2,,Not Placed
+8.57,3.0,EEE,"Data Science, SQL, AI/ML",4,,Not Placed
+7.5,1.0,CSE,"Python, Java",2,,Not Placed
+7.75,0.0,CIVIL,"Python, Java, AI/ML",6,7.99,Placed
+5.19,4.0,CSE,"Web Development, AI/ML, SQL",5,10.56,Placed
+8.27,0.0,ECE,Java,1,,Not Placed
+7.72,0.0,ECE,"AI/ML, SQL, Data Science",6,,Not Placed
+5.92,1.0,CIVIL,"Web Development, SQL, Data Science",3,,Not Placed
+6.66,1.0,CSE,Python,1,9.05,Placed
+7.5,3.0,ECE,Java,1,7.41,Placed
+7.26,2.0,ECE,"Python, AI/ML, SQL",6,8.73,Placed
+6.86,2.0,CSE,"Data Science, Web Development, AI/ML",3,,Not Placed
+7.08,0.0,AIML,"Java, AI/ML, Data Science",4,,Not Placed
+6.91,1.0,ECE,"Python, Data Science, AI/ML",4,,Not Placed
+7.38,1.0,CIVIL,"AI/ML, Java, Python",4,,Not Placed
+8.89,0.0,ECE,"Data Science, AI/ML, Web Development",4,7.45,Placed
+4.25,1.0,CIVIL,SQL,1,,Not Placed
+6.93,1.0,MECH,"Data Science, Web Development",2,,Not Placed
+7.4,0.0,MECH,"Python, Java, Data Science",3,,Not Placed
+7.54,2.0,CIVIL,"Python, AI/ML, SQL",3,9.99,Placed
+6.77,2.0,MECH,"Web Development, Data Science",2,,Not Placed
+5.18,0.0,MECH,"Python, SQL, Java",3,7.4,Placed
+7.58,1.0,CSE,"Web Development, SQL, AI/ML",4,8.58,Placed
+9.19,2.0,MECH,"AI/ML, Python",2,7.68,Placed
+5.44,2.0,CSE,"SQL, Web Development, Data Science",4,,Not Placed
+8.19,3.0,MECH,"AI/ML, Python, Web Development",4,,Not Placed
+6.82,1.0,EEE,SQL,1,,Not Placed
+7.13,3.0,MECH,"Python, Data Science, SQL",3,,Not Placed
+5.99,1.0,EEE,SQL,1,,Not Placed
+6.82,1.0,ECE,"Java, SQL, AI/ML",4,7.42,Placed
+8.7,0.0,ECE,"Data Science, SQL",2,,Not Placed
+7.87,1.0,EEE,"SQL, Java, Python",3,6.51,Placed
+9.19,1.0,ECE,Data Science,1,,Not Placed
+8.55,1.0,ECE,"Python, SQL, Java",4,8.97,Placed
+7.7,2.0,ECE,Data Science,1,7.61,Placed
+9.21,1.0,EEE,"AI/ML, Data Science, Python",6,,Not Placed
+7.7,1.0,AIML,"Web Development, AI/ML, Data Science",6,6.6,Placed
+8.15,0.0,EEE,"SQL, Data Science, Web Development",6,7.74,Placed
+6.86,1.0,AIML,"Data Science, Java, Python",3,,Not Placed
+7.28,1.0,AIML,"Java, Data Science, Web Development",4,8.21,Placed
+6.4,1.0,ECE,"SQL, Python",2,6.12,Placed
+8.34,1.0,CSE,"AI/ML, Web Development, Data Science",4,10.32,Placed
+5.84,2.0,EEE,Python,1,4.91,Placed
+8.1,3.0,MECH,"AI/ML, Python, Data Science",4,,Not Placed
+6.98,1.0,CIVIL,"AI/ML, Python",2,,Not Placed
+8.55,2.0,AIML,"Data Science, AI/ML",2,8.7,Placed
+8.06,3.0,EEE,Python,1,,Not Placed
+9.29,4.0,EEE,"SQL, Web Development, AI/ML",6,9.68,Placed
+8.04,2.0,MECH,"Web Development, Java, Data Science",4,,Not Placed
+5.39,3.0,EEE,"Data Science, Python, Web Development",5,8.06,Placed
+7.12,3.0,MECH,"Java, Data Science, Web Development",4,,Not Placed
+5.85,2.0,CIVIL,"Web Development, Java, Data Science",3,,Not Placed
+6.6,1.0,CSE,"Web Development, AI/ML, SQL",3,10.09,Placed
+8.94,0.0,ECE,"SQL, Python, Web Development",3,8.22,Placed
+7.93,0.0,EEE,"Java, Web Development",2,6.84,Placed
+6.4,1.0,EEE,Data Science,1,,Not Placed
+6.03,1.0,ECE,"AI/ML, Web Development, SQL",5,,Not Placed
+7.24,1.0,AIML,"AI/ML, Python",2,,Not Placed
+5.8,2.0,EEE,"Web Development, Java, Data Science",3,6.62,Placed
+6.43,2.0,MECH,"Web Development, SQL, Java",5,,Not Placed
+7.56,3.0,CSE,"Python, Data Science, Java",3,6.41,Placed
+8.53,0.0,EEE,"AI/ML, Web Development, Python",5,,Not Placed
+7.9,1.0,CIVIL,"Java, Python, AI/ML",3,7.3,Placed
+4.57,2.0,EEE,"AI/ML, Java, Python",5,,Not Placed
+7.55,3.0,CIVIL,"Python, Java, AI/ML",5,,Not Placed
+7.28,4.0,ECE,"Data Science, SQL",2,,Not Placed
+7.68,3.0,CSE,"SQL, Data Science, AI/ML",3,7.99,Placed
+9.06,3.0,MECH,"Data Science, AI/ML",2,7.33,Placed
+4.83,1.0,AIML,Web Development,1,,Not Placed
+6.52,1.0,CSE,"SQL, Java, Web Development",4,7.14,Placed
+7.88,1.0,AIML,"Data Science, SQL, Web Development",3,6.05,Placed
+5.38,2.0,CIVIL,Data Science,1,,Not Placed
+8.9,3.0,MECH,"Python, Java, Data Science",3,9.01,Placed
+7.62,1.0,AIML,SQL,1,,Not Placed
+8.17,2.0,EEE,"Data Science, Java, AI/ML",6,,Not Placed
+6.54,1.0,ECE,"Data Science, Java, AI/ML",4,8.13,Placed
+8.14,0.0,AIML,"AI/ML, Python, SQL",5,6.16,Placed
+8.43,0.0,CIVIL,"Web Development, AI/ML",2,6.28,Placed
+7.47,0.0,MECH,"AI/ML, Data Science, Java",3,,Not Placed
+7.47,3.0,ECE,"Java, Web Development, Data Science",6,,Not Placed
+7.51,1.0,ECE,"Web Development, AI/ML, SQL",4,7.7,Placed
+6.21,3.0,MECH,"Data Science, SQL, Python",4,7.11,Placed
+7.03,2.0,ECE,"Data Science, Web Development, Java",4,9.61,Placed
+7.02,0.0,ECE,"Python, Java, SQL",4,,Not Placed
+7.64,0.0,ECE,"Java, SQL",2,,Not Placed
+8.35,3.0,ECE,"SQL, AI/ML",2,,Not Placed
+5.98,1.0,EEE,"SQL, Java",2,,Not Placed
+7.06,3.0,CSE,Java,1,,Not Placed
+8.9,0.0,ECE,"Web Development, SQL",2,,Not Placed
+6.34,2.0,ECE,"Web Development, Data Science",2,,Not Placed
+6.25,3.0,AIML,"SQL, Python, Data Science",6,11.0,Placed
+7.43,1.0,ECE,"SQL, AI/ML, Java",4,7.89,Placed
+8.17,1.0,ECE,Data Science,1,8.29,Placed
+7.21,4.0,ECE,"Web Development, AI/ML, Data Science",3,,Not Placed
+8.73,1.0,CIVIL,"Python, SQL",2,7.04,Placed
+8.19,1.0,EEE,"Data Science, Web Development",2,9.06,Placed
+8.17,1.0,EEE,"Java, Python",2,,Not Placed
+7.84,1.0,AIML,SQL,1,6.03,Placed
+9.88,2.0,CIVIL,"Data Science, SQL",2,7.99,Placed
+6.96,2.0,CSE,Web Development,1,9.33,Placed
+4.9,1.0,EEE,"AI/ML, Data Science, Java",3,,Not Placed
+9.04,3.0,AIML,"Java, AI/ML, SQL",5,8.83,Placed
+6.67,0.0,MECH,Python,1,,Not Placed
+7.32,0.0,ECE,Java,1,9.0,Placed
+8.71,2.0,AIML,Data Science,1,5.86,Placed
+5.36,4.0,CSE,"Web Development, AI/ML",2,8.41,Placed
+5.76,0.0,MECH,"Python, Web Development, AI/ML",3,6.54,Placed
+5.36,0.0,ECE,"AI/ML, Web Development",2,,Not Placed
+6.29,1.0,AIML,"AI/ML, Web Development",2,,Not Placed
+7.71,2.0,CIVIL,"AI/ML, Data Science",2,7.75,Placed
+7.8,0.0,CSE,"Python, AI/ML, Web Development",3,,Not Placed
+7.52,1.0,ECE,"Web Development, Data Science",2,,Not Placed
+5.58,2.0,CSE,"Data Science, Java, Python",3,,Not Placed
+4.54,1.0,CSE,"SQL, Java, Data Science",6,,Not Placed
+7.26,0.0,CSE,"Data Science, Java",2,7.41,Placed
+6.66,0.0,AIML,"AI/ML, SQL, Java",3,,Not Placed
+,1.0,CIVIL,"Data Science, Python, SQL",3,7.1,Placed
+8.01,1.0,ECE,"Data Science, SQL, Java",3,,Not Placed
+7.36,3.0,CIVIL,"Python, AI/ML, SQL",4,7.3,Placed
+8.07,2.0,AIML,"Data Science, Java, SQL",6,,Not Placed
+7.46,2.0,MECH,"Data Science, Java, AI/ML",5,8.6,Placed
+7.81,4.0,CSE,"Web Development, Python, SQL",4,7.99,Placed
+6.39,1.0,CSE,"Python, Web Development, Java",3,7.5,Placed
+6.99,1.0,CSE,Web Development,1,,Not Placed
+7.43,3.0,CIVIL,"AI/ML, Web Development, Data Science",3,,Not Placed
+8.14,1.0,MECH,"Java, AI/ML, Python",3,,Not Placed
+6.75,2.0,MECH,"SQL, Web Development, Python",5,7.67,Placed
+7.8,2.0,CIVIL,AI/ML,1,11.24,Placed
+6.89,0.0,AIML,"AI/ML, Java, Data Science",3,6.21,Placed
+7.06,1.0,MECH,"Web Development, Data Science, SQL",5,,Not Placed
+8.15,0.0,EEE,"Web Development, Python, SQL",4,6.53,Placed
+4.91,0.0,EEE,"AI/ML, Java, Web Development",6,,Not Placed
+5.71,1.0,EEE,"Python, AI/ML, Web Development",4,,Not Placed
+5.5,1.0,ECE,"Data Science, AI/ML, SQL",6,,Not Placed
+4.52,2.0,CSE,"Data Science, SQL, Python",6,,Not Placed
+6.42,3.0,CSE,"Java, Data Science",2,,Not Placed
+8.06,2.0,EEE,,6,9.36,Placed
+6.87,1.0,EEE,"Web Development, Java, AI/ML",3,8.65,Placed
+7.43,1.0,MECH,"SQL, Web Development, Java",3,,Not Placed
+8.45,1.0,EEE,"Web Development, Data Science, Java",4,,Not Placed
+8.73,0.0,AIML,"Python, AI/ML",2,,Not Placed
+7.12,3.0,ECE,"Web Development, AI/ML",2,,Not Placed
+8.76,1.0,ECE,"Python, Java, AI/ML",4,,Not Placed
+7.31,1.0,CIVIL,"AI/ML, Python, Web Development",6,7.51,Placed
+6.24,3.0,EEE,"AI/ML, Python, SQL",6,,Not Placed
+6.52,1.0,EEE,"Data Science, SQL, Python",4,,Not Placed
+5.5,0.0,MECH,Web Development,1,,Not Placed
+6.18,0.0,ECE,SQL,1,6.91,Placed
+6.79,2.0,CIVIL,"SQL, Python, Web Development",5,6.67,Placed
+8.12,2.0,MECH,"Python, SQL",2,7.45,Placed
+9.18,0.0,CIVIL,"Web Development, Python",2,,Not Placed
+5.61,3.0,MECH,"SQL, Java, Python",4,,Not Placed
+7.65,3.0,EEE,"SQL, Python, Data Science",3,,Not Placed
+6.0,3.0,CSE,"Data Science, Python",2,,Not Placed
+7.75,1.0,EEE,"Data Science, Python",2,,Not Placed
+7.05,0.0,CSE,"Python, Web Development, Java",3,9.81,Placed
+5.09,3.0,EEE,"AI/ML, SQL",2,6.18,Placed
+8.27,1.0,MECH,"Java, AI/ML, Data Science",4,10.04,Placed
+6.5,2.0,EEE,Data Science,1,6.89,Placed
+6.59,2.0,AIML,"Java, Data Science",2,5.29,Placed
+5.97,0.0,CSE,"SQL, Data Science, AI/ML",3,8.6,Placed
+6.45,2.0,MECH,"Python, Java, SQL",6,,Not Placed
+7.69,,MECH,SQL,1,,Not Placed
+6.98,2.0,ECE,"Python, AI/ML, Java",3,7.07,Placed
+7.58,1.0,MECH,"Java, Web Development, SQL",3,,Not Placed
+7.62,3.0,MECH,Python,1,7.71,Placed
+8.72,1.0,EEE,"Web Development, Java, AI/ML",5,,Not Placed
+6.81,2.0,CSE,"Data Science, Python, Web Development",6,,Not Placed
+5.5,3.0,CIVIL,"Web Development, Python, AI/ML",3,4.82,Placed
+8.43,2.0,ECE,"SQL, AI/ML, Web Development",4,,Not Placed
+6.82,1.0,MECH,"SQL, Data Science",2,,Not Placed
+8.48,0.0,CIVIL,"Web Development, Data Science, Python",3,,Not Placed
+7.64,1.0,ECE,"AI/ML, SQL, Data Science",3,7.08,Placed
+7.05,,EEE,Data Science,1,6.1,Placed
+7.6,1.0,CSE,"Java, Data Science, Web Development",5,6.68,Placed
+9.44,2.0,CIVIL,"Java, AI/ML, Web Development",4,,Not Placed
+9.59,1.0,CSE,"AI/ML, Python",2,,Not Placed
+7.28,2.0,EEE,"AI/ML, Python, Data Science",6,8.57,Placed
+7.38,3.0,ECE,"Java, Data Science, Python",6,7.87,Placed
+8.44,1.0,CSE,AI/ML,1,8.07,Placed
+6.23,2.0,ECE,SQL,1,6.32,Placed
+7.58,2.0,CIVIL,"SQL, Data Science, Python",5,7.21,Placed
+7.17,1.0,AIML,"Data Science, Python",2,,Not Placed
+7.56,0.0,AIML,Web Development,1,,Not Placed
+6.24,2.0,AIML,Python,1,7.76,Placed
+5.37,4.0,CSE,"Web Development, Python, Java",3,8.04,Placed
+4.82,2.0,AIML,"AI/ML, Data Science, SQL",6,9.84,Placed
+5.92,3.0,EEE,,2,,Not Placed
+6.67,4.0,MECH,SQL,1,,Not Placed
+6.86,1.0,MECH,"Web Development, Python, Java",6,,Not Placed
+9.43,2.0,MECH,"Web Development, Python, Java",4,,Not Placed
+8.47,1.0,MECH,"AI/ML, SQL",2,,Not Placed
+6.09,4.0,ECE,"Java, SQL",2,,Not Placed
+7.6,0.0,CIVIL,"AI/ML, Python, Java",3,,Not Placed
+6.73,1.0,AIML,"SQL, Data Science, Java",3,,Not Placed
+6.87,3.0,MECH,"AI/ML, Data Science",2,6.86,Placed
+7.41,1.0,CSE,"Web Development, Java, Python",4,,Not Placed
+7.91,2.0,MECH,"AI/ML, SQL, Data Science",4,8.69,Placed
+6.81,1.0,CSE,"SQL, Web Development, Java",3,8.79,Placed
+8.42,4.0,AIML,"Python, SQL, Java",5,9.49,Placed
+5.89,3.0,ECE,"Web Development, Java, Python",4,,Not Placed
+7.21,1.0,MECH,"Java, AI/ML, Web Development",3,,Not Placed
+10.0,2.0,CSE,"Python, AI/ML",2,7.87,Placed
+7.46,1.0,AIML,"Java, AI/ML",2,5.3,Placed
+8.85,2.0,ECE,AI/ML,1,6.13,Placed
+7.31,2.0,MECH,"AI/ML, Data Science",2,,Not Placed
+7.87,3.0,CIVIL,"AI/ML, Java, Web Development",3,7.84,Placed
+7.13,0.0,EEE,Web Development,1,7.41,Placed
+7.0,1.0,EEE,AI/ML,1,,Not Placed
+6.3,2.0,ECE,"Java, Data Science, Web Development",5,6.71,Placed
+7.69,2.0,MECH,"Web Development, Java, Data Science",3,,Not Placed
+6.22,1.0,CSE,Python,1,,Not Placed
+7.97,0.0,CSE,"Java, Python, SQL",3,,Not Placed
+8.45,1.0,AIML,"Web Development, Data Science, AI/ML",4,8.33,Placed
+7.62,3.0,AIML,"Web Development, Data Science, Python",6,8.33,Placed
+6.87,0.0,ECE,Web Development,1,,Not Placed
+7.72,1.0,CIVIL,"Web Development, AI/ML, Python",5,5.57,Placed
+6.85,3.0,EEE,Web Development,1,,Not Placed
+8.28,0.0,ECE,"SQL, Python, Data Science",4,11.6,Placed
+5.09,2.0,AIML,AI/ML,1,,Not Placed
+6.81,1.0,EEE,"Java, Python, Data Science",3,9.1,Placed
+4.91,3.0,AIML,"AI/ML, Web Development, Java",5,,Not Placed
+5.48,2.0,CIVIL,"Java, SQL, Python",3,,Not Placed
+8.77,3.0,ECE,,5,7.09,Placed
+8.23,0.0,EEE,"Web Development, Python, AI/ML",3,5.73,Placed
+6.37,2.0,CIVIL,"Java, Web Development",2,,Not Placed
+5.47,2.0,AIML,"Python, AI/ML, Web Development",3,,Not Placed
+4.0,1.0,ECE,"AI/ML, Python",2,,Not Placed
+6.57,1.0,EEE,"Python, AI/ML, Web Development",5,,Not Placed
+9.98,0.0,AIML,Web Development,1,7.57,Placed
+7.7,4.0,CSE,"AI/ML, Java, Python",3,9.09,Placed
+6.56,2.0,AIML,AI/ML,1,6.63,Placed
+7.73,2.0,CSE,"AI/ML, Java, Data Science",6,7.83,Placed
+5.4,2.0,MECH,"Java, Web Development, AI/ML",4,,Not Placed
+6.86,2.0,CSE,"Python, SQL",2,,Not Placed
+7.31,1.0,AIML,"AI/ML, SQL",2,,Not Placed
+7.1,1.0,CIVIL,Python,1,,Not Placed
+8.11,2.0,EEE,"AI/ML, Web Development, SQL",5,7.09,Placed
+7.6,0.0,MECH,"Web Development, Data Science",2,,Not Placed
+7.97,3.0,MECH,Python,1,,Not Placed
+6.41,3.0,AIML,"Python, Java, Web Development",5,,Not Placed
+8.23,1.0,EEE,"Data Science, Python, Java",4,,Not Placed
+9.07,2.0,AIML,"Data Science, Web Development, Python",3,6.24,Placed
+6.08,0.0,EEE,"SQL, Java, Python",4,,Not Placed
+6.18,4.0,MECH,"Data Science, AI/ML, Web Development",4,,Not Placed
+8.74,3.0,CIVIL,Python,1,,Not Placed
+6.98,3.0,CIVIL,"Web Development, Java, Python",6,7.33,Placed
+8.81,1.0,CSE,"Java, SQL, Data Science",3,,Not Placed
+6.69,0.0,AIML,"Data Science, Java, Python",3,7.82,Placed
+8.87,0.0,EEE,"Web Development, Java, SQL",6,5.16,Placed
+7.35,0.0,AIML,"Web Development, Java",2,,Not Placed
+7.5,0.0,EEE,"Web Development, Java, SQL",5,,Not Placed
+9.0,0.0,CIVIL,Java,1,,Not Placed
+6.78,4.0,AIML,"Python, AI/ML, Web Development",3,6.89,Placed
+6.12,0.0,CIVIL,"Python, Web Development, Data Science",4,6.84,Placed
+6.68,0.0,CIVIL,"AI/ML, Data Science, Java",3,,Not Placed
+7.72,3.0,CIVIL,"SQL, Python",2,,Not Placed
+5.4,2.0,CSE,"Data Science, SQL",2,,Not Placed
+7.93,2.0,AIML,"AI/ML, Java",2,,Not Placed
+6.58,2.0,CSE,Java,1,,Not Placed
+8.52,3.0,CSE,Web Development,1,8.79,Placed
+4.45,2.0,CSE,Java,1,7.04,Placed
+6.3,1.0,ECE,"Web Development, SQL, AI/ML",4,,Not Placed
+5.26,2.0,CSE,"Web Development, Data Science, Java",3,,Not Placed
+6.25,1.0,AIML,"Python, Data Science, AI/ML",3,,Not Placed
+7.48,1.0,CIVIL,"SQL, AI/ML",2,,Not Placed
+6.99,1.0,CIVIL,"Java, Python, SQL",3,,Not Placed
+6.91,0.0,CIVIL,"Web Development, SQL, Data Science",5,7.58,Placed
+7.02,2.0,CSE,"Web Development, Data Science",2,,Not Placed
+7.43,1.0,EEE,"Data Science, SQL",2,7.07,Placed
+6.04,0.0,EEE,SQL,1,,Not Placed
+8.01,1.0,CSE,"Data Science, AI/ML, Web Development",3,7.79,Placed
+7.96,3.0,CIVIL,"Python, AI/ML, SQL",5,8.65,Placed
+7.64,1.0,ECE,"AI/ML, Data Science, Java",5,8.06,Placed
+7.84,2.0,CIVIL,"AI/ML, SQL, Python",4,,Not Placed
+7.54,3.0,CSE,"Python, AI/ML, SQL",4,8.83,Placed
+9.54,0.0,EEE,Python,1,7.27,Placed
+7.1,2.0,CSE,Java,1,6.68,Placed
+6.85,1.0,CIVIL,"Web Development, AI/ML, Data Science",3,7.23,Placed
+6.33,0.0,EEE,"Python, Web Development, AI/ML",4,,Not Placed
+6.01,2.0,CSE,"AI/ML, SQL",2,,Not Placed
+5.77,3.0,AIML,"AI/ML, Python, Java",3,4.48,Placed
+6.18,1.0,ECE,Java,1,,Not Placed
+7.12,2.0,CSE,"Python, AI/ML, Data Science",4,,Not Placed
+7.58,1.0,CSE,"Java, Data Science, AI/ML",5,6.62,Placed
+7.26,2.0,CIVIL,Web Development,1,,Not Placed
+6.32,2.0,CIVIL,"Python, Web Development",2,7.87,Placed
+8.24,2.0,EEE,"SQL, Java",2,,Not Placed
+8.05,2.0,CIVIL,SQL,1,5.79,Placed
+7.02,0.0,EEE,"Java, SQL, Web Development",3,,Not Placed
+6.45,2.0,CSE,"Python, Java",2,9.92,Placed
+7.83,2.0,MECH,"AI/ML, SQL, Web Development",5,,Not Placed
+7.42,2.0,CSE,"Web Development, AI/ML, Data Science",6,8.01,Placed
+5.53,0.0,MECH,"Web Development, Java, AI/ML",4,,Not Placed
+7.12,1.0,ECE,Python,1,6.08,Placed
+7.5,1.0,CSE,Python,1,,Not Placed
+6.17,0.0,AIML,Java,1,,Not Placed
+7.42,1.0,MECH,Data Science,1,9.66,Placed
+5.53,1.0,CIVIL,"AI/ML, Data Science, Python",6,7.19,Placed
+8.74,2.0,EEE,"SQL, Java, Web Development",3,,Not Placed
+8.64,1.0,CSE,Web Development,1,9.89,Placed
+6.91,3.0,CIVIL,"Web Development, Java, SQL",3,,Not Placed
+7.62,2.0,MECH,"Web Development, SQL, AI/ML",4,7.76,Placed
+4.43,2.0,ECE,Web Development,1,7.43,Placed
+5.87,1.0,EEE,"Data Science, AI/ML, Java",5,,Not Placed
+6.86,1.0,CIVIL,"Python, Java, AI/ML",5,6.44,Placed
+5.97,2.0,ECE,Java,1,,Not Placed
+8.02,3.0,CSE,"Data Science, Web Development, Python",3,9.9,Placed
+9.5,1.0,CSE,"AI/ML, Data Science, Java",4,,Not Placed
+5.85,1.0,EEE,"SQL, Java",2,,Not Placed
+6.24,2.0,CIVIL,"Web Development, Data Science, AI/ML",6,6.94,Placed
+7.47,2.0,MECH,"Java, Python",2,6.84,Placed
+9.05,0.0,EEE,SQL,1,7.74,Placed
+5.79,1.0,AIML,"Web Development, Python, Java",3,6.26,Placed
+7.49,1.0,ECE,"Data Science, Web Development",2,7.35,Placed
+9.29,3.0,CSE,"Web Development, SQL, AI/ML",3,8.9,Placed
+5.3,1.0,ECE,"Python, Web Development, SQL",3,6.32,Placed
+5.73,1.0,EEE,"Data Science, AI/ML, Python",3,,Not Placed
+6.71,4.0,CIVIL,"AI/ML, Python, Web Development",3,,Not Placed
+6.6,1.0,CIVIL,"Python, Java, Web Development",3,,Not Placed
+8.13,0.0,MECH,"Java, SQL, Web Development",3,6.88,Placed
+7.48,0.0,CSE,"SQL, AI/ML, Data Science",4,,Not Placed
+,0.0,MECH,"Web Development, Java, SQL",3,4.25,Placed
+7.79,0.0,AIML,"AI/ML, Data Science, Python",3,,Not Placed
+6.54,1.0,EEE,"Python, SQL, Java",4,,Not Placed
+8.67,2.0,CIVIL,"Data Science, Java, Python",3,8.81,Placed
+,2.0,CIVIL,"Java, AI/ML, Python",3,,Not Placed
+6.47,0.0,EEE,"AI/ML, Java, SQL",5,,Not Placed
+7.82,2.0,AIML,"Data Science, AI/ML, Python",4,,Not Placed
+,0.0,EEE,"Web Development, SQL",2,,Not Placed
+7.72,3.0,MECH,"Python, Java, SQL",4,7.57,Placed
+5.26,0.0,EEE,"Python, Java, Data Science",5,7.62,Placed
+7.82,2.0,ECE,"SQL, Web Development, Data Science",3,,Not Placed
+6.01,1.0,ECE,"Java, SQL, Python",3,7.88,Placed
+7.47,2.0,EEE,"Web Development, AI/ML, Java",5,4.46,Placed
+5.56,1.0,CSE,"Web Development, SQL, Java",3,,Not Placed
+7.71,2.0,CIVIL,"Python, SQL",2,,Not Placed
+6.27,1.0,CSE,"Data Science, Web Development, AI/ML",6,,Not Placed
+5.72,3.0,CIVIL,"Python, Data Science, Java",3,,Not Placed
+8.02,1.0,CSE,"AI/ML, Java, Web Development",3,,Not Placed
+7.48,2.0,EEE,"SQL, Data Science",2,3.57,Placed
+6.49,3.0,ECE,"Python, SQL",2,,Not Placed
+8.87,4.0,EEE,Java,1,9.83,Placed
+6.69,1.0,ECE,"Python, Java",2,6.47,Placed
+7.24,1.0,CIVIL,"Web Development, Python",2,6.78,Placed
+7.51,1.0,CSE,"Web Development, AI/ML, Python",4,,Not Placed
+6.49,1.0,CIVIL,"SQL, Web Development, Data Science",4,,Not Placed
+7.74,2.0,MECH,"Data Science, SQL",2,,Not Placed
+6.59,4.0,MECH,"Web Development, SQL",2,8.6,Placed
+6.73,4.0,CSE,"Data Science, Python",2,6.05,Placed
+8.77,1.0,CSE,"Data Science, AI/ML, Python",4,6.98,Placed
+6.0,2.0,ECE,"SQL, Java",2,7.2,Placed
+4.43,3.0,AIML,"Python, Web Development, AI/ML",4,5.36,Placed
+9.05,3.0,MECH,AI/ML,1,5.57,Placed
+10.0,0.0,CIVIL,"Web Development, SQL, Python",5,,Not Placed
+6.73,1.0,ECE,"Python, Java, Web Development",3,,Not Placed
+4.97,3.0,MECH,"Data Science, AI/ML, SQL",3,,Not Placed
+6.84,1.0,CSE,"SQL, Python, Java",6,8.48,Placed
+6.87,1.0,MECH,"Java, AI/ML",2,,Not Placed
+6.98,4.0,CSE,Java,1,7.95,Placed
+5.92,4.0,MECH,SQL,1,7.22,Placed
+7.87,3.0,ECE,"Java, Web Development, AI/ML",4,,Not Placed
+7.8,2.0,ECE,"AI/ML, SQL, Java",3,7.46,Placed
+5.48,1.0,AIML,"Java, Data Science",2,,Not Placed
+8.0,1.0,ECE,"Web Development, AI/ML, Java",3,,Not Placed
+9.56,2.0,CIVIL,"AI/ML, SQL, Data Science",4,9.81,Placed
+7.4,2.0,MECH,"SQL, AI/ML, Java",4,8.08,Placed
+6.81,1.0,ECE,Python,1,,Not Placed
+7.04,2.0,AIML,"SQL, AI/ML",2,,Not Placed
+7.91,1.0,EEE,"AI/ML, Web Development, Data Science",4,6.99,Placed
+5.21,2.0,MECH,"Data Science, Web Development, AI/ML",3,,Not Placed
+7.39,1.0,AIML,"Python, Data Science, SQL",4,,Not Placed
+6.75,1.0,MECH,"Java, SQL",2,8.0,Placed
+9.32,0.0,CIVIL,"AI/ML, Java",2,6.73,Placed
+7.0,0.0,CIVIL,"AI/ML, Python, SQL",5,5.68,Placed
+9.12,3.0,EEE,"AI/ML, Python, SQL",3,9.82,Placed
+5.93,1.0,AIML,"SQL, Data Science, Python",6,,Not Placed
+7.88,1.0,AIML,Data Science,1,,Not Placed
+7.57,2.0,MECH,"Web Development, SQL, Java",3,,Not Placed
+6.2,2.0,ECE,"SQL, Data Science, Python",3,,Not Placed
+7.4,0.0,CSE,"AI/ML, Python, Data Science",5,6.64,Placed
+8.59,1.0,MECH,AI/ML,1,8.2,Placed
+6.83,0.0,CSE,"Data Science, Java, SQL",3,5.03,Placed
+5.25,2.0,CIVIL,"SQL, Python",2,,Not Placed
+7.18,1.0,ECE,"SQL, Python, Data Science",4,,Not Placed
+6.16,0.0,ECE,Data Science,1,,Not Placed
+6.81,0.0,CSE,"Python, SQL, AI/ML",3,,Not Placed
+7.11,2.0,AIML,Python,1,,Not Placed
+5.24,0.0,CIVIL,"Data Science, SQL, Web Development",4,,Not Placed
+5.34,3.0,EEE,"AI/ML, Java, Data Science",6,7.1,Placed
+7.75,0.0,CIVIL,"Java, AI/ML",2,,Not Placed
+6.6,2.0,CIVIL,Python,1,,Not Placed
+4.25,1.0,CSE,Data Science,1,,Not Placed
+8.1,1.0,ECE,"AI/ML, Web Development, SQL",3,5.57,Placed
+7.51,0.0,CIVIL,"Web Development, Java, Data Science",4,8.91,Placed
+6.38,2.0,ECE,"Python, Data Science, Web Development",3,7.84,Placed
+5.69,3.0,EEE,"Data Science, Python, Java",4,,Not Placed
+8.16,0.0,EEE,Java,1,6.26,Placed
+7.6,0.0,MECH,Python,1,,Not Placed
+9.94,3.0,CIVIL,"Data Science, Java, AI/ML",4,8.79,Placed
+7.68,2.0,CIVIL,SQL,1,7.25,Placed
+7.65,0.0,EEE,Python,1,,Not Placed
+7.01,0.0,EEE,"Data Science, Java, SQL",5,6.91,Placed
+8.14,2.0,ECE,"Web Development, SQL, Java",6,7.92,Placed
+7.92,2.0,CSE,SQL,1,,Not Placed
+8.64,2.0,MECH,"AI/ML, Web Development",2,7.49,Placed
+6.6,4.0,CSE,Data Science,1,,Not Placed
+6.7,1.0,MECH,"AI/ML, Python",2,6.75,Placed
+6.65,1.0,ECE,Data Science,1,6.59,Placed
+8.11,1.0,MECH,"Data Science, Web Development, SQL",4,,Not Placed
+8.92,1.0,CIVIL,Web Development,1,,Not Placed
+6.67,1.0,EEE,Web Development,1,,Not Placed
+6.71,0.0,EEE,"Python, SQL",2,,Not Placed
+7.56,1.0,ECE,"Data Science, Web Development",2,,Not Placed
+6.92,2.0,ECE,Java,1,,Not Placed
+8.29,0.0,CSE,"SQL, Web Development",2,6.7,Placed
+4.61,1.0,CSE,"Java, Web Development, Python",5,6.39,Placed
+6.25,2.0,MECH,"Java, AI/ML",2,7.04,Placed
+6.3,2.0,CIVIL,SQL,1,,Not Placed
+4.53,2.0,CSE,"SQL, Python",2,,Not Placed
+6.09,3.0,AIML,"Data Science, SQL, Web Development",3,7.61,Placed
+6.15,2.0,EEE,"Python, AI/ML",2,,Not Placed
+6.97,0.0,MECH,"Data Science, Web Development, AI/ML",5,6.39,Placed
+8.48,1.0,MECH,"Data Science, Java, AI/ML",3,8.95,Placed
+6.92,2.0,MECH,"Data Science, Web Development, SQL",3,8.87,Placed
+6.01,1.0,CSE,"AI/ML, Python, Java",6,,Not Placed
+7.13,0.0,AIML,"SQL, Data Science, AI/ML",4,7.38,Placed
+8.41,1.0,ECE,"Web Development, Data Science, Python",4,,Not Placed
+6.08,1.0,CSE,"Data Science, Java, Web Development",3,,Not Placed
+6.15,1.0,ECE,"SQL, Web Development, Python",5,7.37,Placed
+7.84,0.0,ECE,"AI/ML, Data Science, Web Development",3,7.8,Placed
+6.95,3.0,CIVIL,"Data Science, Web Development",2,5.89,Placed
+7.94,3.0,AIML,"AI/ML, Java",2,,Not Placed
+7.18,0.0,CIVIL,"SQL, Data Science, Web Development",3,,Not Placed
+8.01,,MECH,"AI/ML, Data Science",2,7.4,Placed
+6.01,0.0,MECH,"SQL, Python, Java",3,,Not Placed
+7.19,3.0,MECH,Data Science,1,6.77,Placed
+6.96,4.0,CIVIL,"Web Development, Python, AI/ML",3,7.98,Placed
+5.8,0.0,AIML,"AI/ML, Java",2,6.91,Placed
+5.4,2.0,ECE,Web Development,1,,Not Placed
+7.99,4.0,EEE,"Web Development, Python, Java",6,8.92,Placed
+6.8,3.0,CIVIL,"Web Development, Python",2,,Not Placed
+6.02,4.0,CSE,"Java, SQL, Data Science",4,10.7,Placed
+7.09,2.0,ECE,Java,1,,Not Placed
+8.5,0.0,AIML,"Java, AI/ML, Web Development",3,6.0,Placed
+4.58,3.0,AIML,"Web Development, SQL, AI/ML",6,5.69,Placed
+5.48,2.0,MECH,"Web Development, Java, Python",6,,Not Placed
+6.14,2.0,AIML,"AI/ML, Java",2,6.73,Placed
+8.88,1.0,MECH,"Java, SQL, Web Development",6,6.03,Placed
+7.52,2.0,CIVIL,SQL,1,8.82,Placed
+8.08,0.0,MECH,"Data Science, Web Development, Python",5,,Not Placed
+5.89,2.0,AIML,"Python, Java, AI/ML",4,8.09,Placed
+5.91,,CSE,"SQL, Data Science",2,,Not Placed
+7.71,2.0,ECE,"Data Science, Java, AI/ML",4,,Not Placed
+7.27,3.0,EEE,"Python, Web Development, Data Science",4,,Not Placed
+7.83,1.0,MECH,"Python, Web Development",2,5.24,Placed
+6.98,1.0,ECE,"SQL, Python, AI/ML",3,,Not Placed
+7.52,1.0,AIML,"SQL, Data Science, Python",3,7.14,Placed
+7.38,4.0,CIVIL,"AI/ML, SQL, Web Development",3,11.04,Placed
+8.09,2.0,CIVIL,"SQL, Python, Java",3,10.25,Placed
+8.13,1.0,EEE,SQL,1,9.4,Placed
+5.34,0.0,MECH,"Data Science, Python, Web Development",3,,Not Placed
+4.62,0.0,CIVIL,"AI/ML, SQL",2,,Not Placed
+8.35,1.0,ECE,"AI/ML, Python, Data Science",6,,Not Placed
+8.57,3.0,CSE,"Data Science, AI/ML, Web Development",3,7.08,Placed
+6.03,2.0,EEE,"Python, Web Development, Data Science",3,,Not Placed
+5.06,0.0,ECE,"AI/ML, Web Development, Python",5,,Not Placed
+7.31,3.0,MECH,"SQL, Python, Java",4,,Not Placed
+8.27,1.0,MECH,"Java, Python, AI/ML",4,,Not Placed
+9.27,3.0,ECE,"SQL, Python",2,6.09,Placed
+7.79,1.0,ECE,SQL,1,,Not Placed
+6.77,2.0,ECE,Web Development,1,,Not Placed
+6.17,3.0,EEE,AI/ML,1,7.07,Placed
+7.21,1.0,EEE,"SQL, Web Development, Data Science",4,6.61,Placed
+6.86,2.0,EEE,Web Development,1,6.62,Placed
+6.03,4.0,EEE,"Data Science, Web Development, Java",3,7.91,Placed
+9.56,0.0,CIVIL,"Data Science, Java, Web Development",4,,Not Placed
+9.25,0.0,AIML,Java,1,7.49,Placed
+8.51,2.0,AIML,"SQL, Web Development, AI/ML",5,,Not Placed
+6.14,1.0,MECH,"Data Science, Python, Web Development",4,5.93,Placed
+8.18,0.0,CIVIL,"Java, SQL, Python",4,,Not Placed
+7.94,1.0,EEE,Java,1,,Not Placed
+7.71,2.0,ECE,Data Science,1,7.07,Placed
+8.64,1.0,ECE,"Data Science, SQL",2,6.73,Placed
+7.93,1.0,ECE,"Data Science, SQL, Web Development",3,7.27,Placed
+8.05,3.0,CSE,"AI/ML, SQL, Python",3,,Not Placed
+7.93,1.0,EEE,"SQL, Web Development",2,,Not Placed
+7.59,3.0,AIML,"SQL, Data Science",2,6.32,Placed
+5.15,1.0,AIML,"Web Development, SQL",2,,Not Placed
+7.3,4.0,EEE,"Python, SQL, Data Science",3,7.33,Placed
+6.56,2.0,CIVIL,"Web Development, SQL, Python",4,,Not Placed
+5.73,0.0,AIML,"AI/ML, Data Science, Python",4,5.99,Placed
+9.13,3.0,CIVIL,"Web Development, Java, AI/ML",4,,Not Placed
+9.19,1.0,EEE,"AI/ML, Python, SQL",5,7.16,Placed
+8.76,0.0,CIVIL,"Data Science, Web Development, AI/ML",5,9.54,Placed
+7.49,0.0,ECE,"Data Science, Python",2,,Not Placed
+8.75,2.0,CIVIL,"SQL, Web Development, AI/ML",4,,Not Placed
+7.21,0.0,EEE,"Data Science, Java",2,,Not Placed
+7.43,1.0,MECH,"Java, Data Science",2,,Not Placed
+5.94,0.0,EEE,"Python, Web Development",2,,Not Placed
+7.66,1.0,ECE,"Data Science, Web Development",2,,Not Placed
+7.27,1.0,EEE,"Python, SQL, Java",3,7.76,Placed
+5.7,1.0,CIVIL,"Web Development, Data Science, SQL",6,9.55,Placed
+7.14,1.0,MECH,"Java, Python, SQL",5,,Not Placed
+7.11,0.0,CSE,"AI/ML, Data Science, Web Development",4,4.98,Placed
+9.27,2.0,MECH,"Data Science, AI/ML, Python",5,7.08,Placed
+8.23,1.0,CIVIL,Data Science,1,,Not Placed
+7.21,2.0,MECH,"Python, Web Development, Data Science",4,5.41,Placed
+7.49,0.0,ECE,"SQL, AI/ML, Python",3,,Not Placed
+7.25,0.0,ECE,"AI/ML, Java, Python",4,7.94,Placed
+6.97,1.0,MECH,"Data Science, Java, SQL",3,,Not Placed
+5.96,1.0,EEE,"Java, Python, Data Science",4,,Not Placed
+7.03,1.0,ECE,"SQL, AI/ML, Data Science",3,,Not Placed
+6.34,3.0,ECE,"Java, AI/ML",2,,Not Placed
+5.76,1.0,ECE,Python,1,,Not Placed
+7.79,2.0,CSE,"Web Development, Java",2,7.12,Placed
+7.65,2.0,CSE,AI/ML,1,6.16,Placed
+5.15,0.0,CSE,"SQL, Python, Java",5,5.87,Placed
+7.06,1.0,ECE,"Web Development, Java",2,7.3,Placed
+8.35,1.0,EEE,"SQL, Java, AI/ML",3,,Not Placed
+8.42,1.0,ECE,"AI/ML, Data Science, Web Development",3,4.85,Placed
+8.38,0.0,CIVIL,"SQL, AI/ML, Web Development",4,7.25,Placed
+7.24,2.0,AIML,SQL,1,7.63,Placed
+6.23,3.0,ECE,"Data Science, Web Development",2,8.22,Placed
+5.95,0.0,AIML,"Web Development, SQL, AI/ML",6,9.06,Placed
+7.6,2.0,AIML,"Java, AI/ML, Web Development",3,7.94,Placed
+7.64,2.0,EEE,"Web Development, SQL, Java",5,6.47,Placed
+8.68,1.0,AIML,"AI/ML, Web Development",2,,Not Placed
+8.46,2.0,AIML,AI/ML,1,,Not Placed
+7.05,2.0,MECH,"Data Science, Web Development, SQL",3,,Not Placed
+5.77,3.0,MECH,"SQL, AI/ML, Web Development",4,,Not Placed
+6.83,4.0,AIML,"AI/ML, Python",2,,Not Placed
+7.45,0.0,CSE,"Python, SQL",2,,Not Placed
+6.97,1.0,AIML,"Java, AI/ML, Data Science",5,8.08,Placed
+6.54,2.0,EEE,"SQL, Python, Web Development",5,,Not Placed
+7.49,0.0,CIVIL,"Web Development, Python, SQL",3,,Not Placed
+6.62,1.0,CSE,"Data Science, SQL",2,,Not Placed
+6.48,4.0,CSE,"Web Development, AI/ML, SQL",3,6.58,Placed
+7.56,0.0,EEE,"Python, Web Development, AI/ML",4,5.59,Placed
+6.74,1.0,CIVIL,"SQL, Java, Web Development",6,,Not Placed
+7.48,3.0,EEE,"Web Development, Data Science, Python",6,8.39,Placed
+7.51,1.0,CIVIL,"Web Development, AI/ML, SQL",4,,Not Placed
+5.89,1.0,EEE,"AI/ML, Java, SQL",3,,Not Placed
+6.65,4.0,CSE,"AI/ML, Web Development",2,,Not Placed
+8.85,1.0,ECE,Java,1,8.06,Placed
+5.86,0.0,MECH,"Data Science, Java, AI/ML",4,,Not Placed
+4.77,0.0,EEE,"Java, Data Science, Web Development",3,,Not Placed
+5.06,3.0,AIML,"AI/ML, SQL, Python",5,,Not Placed
+7.23,1.0,AIML,Java,1,,Not Placed
+7.24,1.0,EEE,"AI/ML, Python, Data Science",3,,Not Placed
+7.06,0.0,ECE,"AI/ML, Web Development, Java",6,8.01,Placed
+8.6,1.0,EEE,"Java, AI/ML, Python",3,,Not Placed
+4.13,3.0,ECE,"Java, Web Development, AI/ML",3,,Not Placed
+7.66,1.0,ECE,"Web Development, AI/ML, Data Science",6,9.0,Placed
+9.0,4.0,EEE,"SQL, Python, Data Science",4,7.93,Placed
+5.9,1.0,CSE,"Python, AI/ML",2,5.08,Placed
+6.76,1.0,ECE,"SQL, Data Science, Python",5,7.92,Placed
+6.33,3.0,ECE,"SQL, Data Science, AI/ML",5,,Not Placed
+6.17,1.0,MECH,"Java, AI/ML",2,,Not Placed
+6.82,1.0,MECH,"Web Development, AI/ML, Data Science",4,5.58,Placed
+8.84,3.0,ECE,"Web Development, AI/ML, Python",3,,Not Placed
+9.31,1.0,AIML,"AI/ML, Web Development, Java",3,8.95,Placed
+6.81,2.0,AIML,"SQL, Python",2,7.08,Placed
+9.39,4.0,AIML,"AI/ML, Web Development, Data Science",5,,Not Placed
+7.24,0.0,AIML,"Web Development, AI/ML, Python",3,,Not Placed
+9.22,1.0,MECH,Data Science,1,,Not Placed
+7.09,0.0,CSE,"Data Science, Python, AI/ML",4,10.24,Placed
+7.35,1.0,CSE,Web Development,1,,Not Placed
+7.62,0.0,EEE,"AI/ML, Python, Web Development",6,,Not Placed
+10.0,2.0,AIML,"SQL, Data Science",2,,Not Placed
+8.18,0.0,MECH,Web Development,1,,Not Placed
+6.39,2.0,MECH,"Java, Web Development, SQL",3,6.36,Placed
+8.31,1.0,MECH,"SQL, Web Development, Data Science",3,,Not Placed
+6.78,1.0,ECE,"Python, SQL, AI/ML",3,,Not Placed
+6.64,1.0,ECE,Python,1,,Not Placed
+8.24,2.0,ECE,"Java, Python, SQL",3,,Not Placed
+7.24,1.0,AIML,"Java, Python",2,,Not Placed
+7.52,1.0,EEE,"Java, Python, Web Development",3,7.6,Placed
+7.22,3.0,CIVIL,"SQL, Data Science",2,9.45,Placed
+7.59,2.0,AIML,"AI/ML, Data Science, Java",4,6.73,Placed
+7.69,0.0,CSE,"Data Science, AI/ML",2,8.13,Placed
+4.97,,EEE,"Web Development, Data Science, Python",3,,Not Placed
+7.97,1.0,ECE,,5,7.89,Placed
+6.07,0.0,MECH,Python,1,7.01,Placed
+5.54,1.0,CIVIL,"SQL, Data Science, Python",3,,Not Placed
+7.13,0.0,CIVIL,"Python, Java, SQL",3,,Not Placed
+7.3,1.0,ECE,"SQL, Java, Web Development",3,7.62,Placed
+6.4,2.0,CIVIL,"SQL, Data Science",2,,Not Placed
+8.16,0.0,CSE,"AI/ML, Java, Web Development",5,,Not Placed
+5.66,2.0,ECE,Java,1,8.51,Placed
+6.73,3.0,AIML,,1,,Not Placed
+6.53,2.0,CIVIL,"Data Science, Python, AI/ML",4,,Not Placed
+7.15,2.0,EEE,SQL,1,6.45,Placed
+7.52,2.0,ECE,"Python, Java, SQL",3,,Not Placed
+6.04,4.0,CSE,"Java, AI/ML",2,6.25,Placed
+8.03,1.0,MECH,"AI/ML, Data Science",2,,Not Placed
+7.27,0.0,EEE,"SQL, Data Science, Python",3,7.72,Placed
+5.02,1.0,CIVIL,"AI/ML, Python, Data Science",3,6.37,Placed
+4.95,2.0,ECE,"Web Development, AI/ML, Python",5,5.59,Placed
+7.19,0.0,CSE,"AI/ML, SQL, Java",3,,Not Placed
+6.95,2.0,ECE,"SQL, AI/ML, Data Science",4,6.77,Placed
+7.08,0.0,EEE,"Data Science, Web Development, Python",3,,Not Placed
+7.17,3.0,AIML,"SQL, Data Science, Web Development",6,9.54,Placed
+7.46,1.0,CSE,"SQL, Java",2,7.46,Placed
+8.29,0.0,MECH,Data Science,1,6.81,Placed
+5.92,0.0,EEE,"Java, AI/ML, Python",6,,Not Placed
+5.85,1.0,ECE,"Python, AI/ML",2,,Not Placed
+5.94,1.0,EEE,"Java, SQL, AI/ML",6,,Not Placed
+7.53,0.0,MECH,"Web Development, Python, Data Science",4,,Not Placed
+8.63,1.0,CSE,"SQL, Web Development, Python",3,6.08,Placed
+6.7,0.0,ECE,Python,1,,Not Placed
+4.32,1.0,AIML,"Java, Web Development, Python",5,,Not Placed
+5.24,1.0,CSE,Java,1,,Not Placed
+6.24,1.0,CSE,"Data Science, SQL, AI/ML",5,,Not Placed
+6.56,1.0,ECE,"Java, Python, Web Development",3,5.56,Placed
+6.73,,EEE,"Data Science, AI/ML",2,,Not Placed
+7.24,0.0,EEE,Python,1,,Not Placed
+6.84,0.0,MECH,"Data Science, SQL, Web Development",4,,Not Placed
+8.41,2.0,ECE,"Data Science, Java",2,6.62,Placed
+6.42,4.0,EEE,"Java, Web Development, SQL",3,,Not Placed
+6.21,3.0,MECH,Java,1,,Not Placed
+7.75,1.0,EEE,"Data Science, SQL",2,7.03,Placed
+5.43,2.0,CIVIL,"Web Development, Data Science, SQL",4,,Not Placed
+7.65,1.0,AIML,"Java, Web Development",2,,Not Placed
+7.32,2.0,MECH,Data Science,1,,Not Placed
+7.03,2.0,MECH,"Data Science, SQL",2,,Not Placed
+9.03,3.0,EEE,"Python, AI/ML, SQL",3,10.97,Placed
+6.48,3.0,CSE,"Python, Web Development",2,5.36,Placed
+9.57,1.0,EEE,"Web Development, SQL, Java",4,6.9,Placed
+6.94,2.0,CIVIL,"AI/ML, Python, Web Development",3,8.45,Placed
+5.73,2.0,EEE,"Java, AI/ML, Python",6,6.55,Placed
+7.28,1.0,CSE,"Python, AI/ML",2,,Not Placed
+5.96,3.0,AIML,"Python, Data Science, Web Development",3,7.69,Placed
+6.34,0.0,EEE,"Python, Java",2,,Not Placed
+7.66,4.0,MECH,Data Science,1,9.47,Placed
+7.84,2.0,ECE,SQL,1,,Not Placed
+6.48,0.0,CIVIL,,2,,Not Placed
+8.34,2.0,MECH,"Data Science, Web Development",2,,Not Placed
+8.53,0.0,AIML,"AI/ML, Web Development",2,7.18,Placed
+8.85,2.0,AIML,"Java, Python, AI/ML",3,,Not Placed
+7.81,2.0,CIVIL,"Web Development, AI/ML",2,9.73,Placed
+8.77,2.0,EEE,"Web Development, AI/ML",2,9.02,Placed
+5.04,3.0,CIVIL,Java,1,,Not Placed
+6.83,0.0,CIVIL,"AI/ML, SQL, Java",6,,Not Placed
+6.2,1.0,ECE,"Python, Data Science, Web Development",4,,Not Placed
+7.34,1.0,CSE,Web Development,1,,Not Placed
+6.54,0.0,CIVIL,Web Development,1,,Not Placed
+7.01,1.0,EEE,Data Science,1,,Not Placed
+9.36,1.0,CSE,"Data Science, AI/ML, Java",6,,Not Placed
+7.0,1.0,EEE,"AI/ML, Data Science, Web Development",5,7.62,Placed
+7.68,1.0,CSE,"SQL, Web Development, Data Science",5,8.05,Placed
+6.93,3.0,AIML,"Web Development, Python",2,8.83,Placed
+7.29,1.0,ECE,,4,8.2,Placed
+7.21,3.0,ECE,"Java, Data Science, Web Development",5,8.5,Placed
+7.72,1.0,EEE,"Web Development, Python",2,6.47,Placed
+8.54,1.0,CIVIL,"Python, Java, Data Science",3,,Not Placed
+9.09,1.0,ECE,"AI/ML, Python, Web Development",4,5.89,Placed
+7.56,1.0,MECH,"SQL, Web Development",2,,Not Placed
+7.88,1.0,CIVIL,Data Science,1,,Not Placed
+5.88,1.0,MECH,Web Development,1,,Not Placed
+7.1,0.0,AIML,"AI/ML, Java, SQL",3,,Not Placed
+8.28,1.0,MECH,"Web Development, Data Science, Java",3,,Not Placed
+8.2,2.0,AIML,"Data Science, SQL",2,7.87,Placed
+7.44,1.0,ECE,"Data Science, AI/ML",2,6.75,Placed
+8.22,3.0,EEE,"Java, AI/ML",2,,Not Placed
+7.76,1.0,AIML,"Web Development, SQL, Data Science",5,7.86,Placed
+8.58,4.0,CSE,SQL,1,7.7,Placed
+7.53,2.0,CIVIL,"AI/ML, SQL, Python",5,7.49,Placed
+6.79,,MECH,Data Science,1,,Not Placed
+7.59,3.0,CSE,"AI/ML, SQL",2,,Not Placed
+4.0,0.0,ECE,"SQL, Web Development, Java",5,,Not Placed
+7.64,1.0,AIML,"AI/ML, Data Science, Web Development",5,6.6,Placed
+4.0,0.0,CIVIL,"Python, AI/ML, Data Science",3,,Not Placed
+5.22,3.0,CIVIL,Data Science,1,,Not Placed
+7.72,2.0,MECH,"SQL, Data Science",2,6.3,Placed
+7.75,1.0,ECE,,1,8.56,Placed
+5.86,3.0,CSE,Python,1,6.18,Placed
+6.38,0.0,AIML,"SQL, AI/ML, Python",3,,Not Placed
+8.78,2.0,CSE,Data Science,1,8.73,Placed
+6.64,2.0,MECH,"AI/ML, SQL, Python",4,,Not Placed
+9.78,0.0,CSE,"Data Science, SQL, Java",3,7.22,Placed
+7.2,2.0,MECH,"Data Science, Java, Python",6,6.84,Placed
+7.67,3.0,CIVIL,"AI/ML, Web Development, Python",5,8.1,Placed
+9.06,0.0,AIML,"Java, Web Development, Python",4,7.46,Placed
+7.35,1.0,MECH,"Python, SQL",2,,Not Placed
+6.05,1.0,CIVIL,"Data Science, SQL, AI/ML",3,,Not Placed
+7.07,2.0,ECE,"AI/ML, SQL, Data Science",4,8.28,Placed
+7.16,0.0,ECE,"Python, Data Science, SQL",4,,Not Placed
+5.63,3.0,AIML,"Web Development, Python",2,,Not Placed
+6.91,3.0,ECE,"Web Development, Java, Python",4,8.04,Placed
+6.35,0.0,CIVIL,"AI/ML, Python, Web Development",4,,Not Placed
+8.26,1.0,EEE,"Python, Web Development, Data Science",3,7.94,Placed
+7.24,2.0,AIML,"Java, Data Science, Web Development",5,,Not Placed
+6.87,2.0,EEE,"Java, AI/ML, Python",5,,Not Placed
+7.08,1.0,MECH,"Web Development, SQL, AI/ML",5,,Not Placed
+7.46,0.0,CSE,"Java, Python, Data Science",4,,Not Placed
+7.91,0.0,MECH,"AI/ML, Python",2,3.55,Placed
+6.05,4.0,AIML,"Data Science, Web Development, SQL",3,9.06,Placed
+6.0,1.0,AIML,"Web Development, Java, Python",3,8.12,Placed
+8.47,3.0,ECE,"AI/ML, Java, SQL",3,,Not Placed
+6.73,1.0,EEE,"SQL, Data Science, Web Development",3,5.33,Placed
+5.57,3.0,CIVIL,"Python, Java, Web Development",6,5.74,Placed
+7.71,0.0,AIML,"Data Science, SQL",2,7.96,Placed
+7.73,0.0,AIML,"Python, Web Development",2,7.24,Placed
+5.44,3.0,ECE,"AI/ML, Web Development, Data Science",4,8.2,Placed
+7.46,3.0,CIVIL,"Web Development, AI/ML, Python",3,7.95,Placed
+8.05,1.0,CIVIL,SQL,1,,Not Placed
+7.63,1.0,ECE,"Web Development, Python, Data Science",4,,Not Placed
+7.93,1.0,MECH,"Data Science, Python",2,8.72,Placed
+,1.0,CIVIL,"Data Science, AI/ML, SQL",4,,Not Placed
+7.58,0.0,CIVIL,"Data Science, SQL, Java",4,5.66,Placed
+6.85,3.0,MECH,"AI/ML, SQL, Python",3,,Not Placed
+6.64,1.0,EEE,Web Development,1,,Not Placed
+8.2,2.0,CIVIL,"Data Science, Java",2,,Not Placed
+8.9,0.0,AIML,"AI/ML, Python",2,7.47,Placed
+9.26,0.0,ECE,"Web Development, SQL, Python",3,6.97,Placed
+8.71,2.0,MECH,"Data Science, AI/ML, SQL",4,5.36,Placed
+7.07,1.0,CSE,"Java, AI/ML, Python",4,,Not Placed
+7.61,2.0,EEE,"Data Science, SQL, Java",5,,Not Placed
+8.08,0.0,CIVIL,"Web Development, AI/ML, SQL",4,11.46,Placed
+7.34,3.0,AIML,"Web Development, Data Science, Python",4,6.8,Placed
+7.35,2.0,MECH,"Web Development, Java, Data Science",4,,Not Placed
+8.15,3.0,ECE,"AI/ML, Python, Web Development",6,9.03,Placed
+7.13,0.0,CIVIL,AI/ML,1,5.81,Placed
+6.36,1.0,EEE,"Java, Python",2,,Not Placed
+6.72,1.0,CSE,"Python, AI/ML, Web Development",6,8.3,Placed
+7.93,2.0,MECH,Web Development,1,7.48,Placed
+7.2,1.0,CSE,"AI/ML, Python, Web Development",4,8.53,Placed
+7.59,0.0,AIML,Python,1,,Not Placed
+7.97,1.0,CIVIL,"Java, SQL, Python",4,8.42,Placed
+6.77,1.0,CIVIL,"Data Science, Python, SQL",4,,Not Placed
+8.07,1.0,CSE,Java,1,6.05,Placed
+7.64,0.0,ECE,"Python, AI/ML, Data Science",3,,Not Placed
+5.78,1.0,CSE,"Python, Java",2,,Not Placed
+8.86,2.0,AIML,"Data Science, Java, AI/ML",4,,Not Placed
+6.62,1.0,CIVIL,"SQL, AI/ML",2,,Not Placed
+5.3,1.0,AIML,"SQL, Python, Web Development",3,6.73,Placed
+6.0,2.0,EEE,SQL,1,,Not Placed
+6.03,2.0,MECH,Java,1,,Not Placed
+7.26,1.0,CIVIL,"AI/ML, Data Science, Python",3,,Not Placed
+6.89,2.0,ECE,"Java, Python",2,,Not Placed
+6.81,4.0,MECH,"SQL, Data Science, AI/ML",5,,Not Placed
+7.91,1.0,ECE,"Web Development, AI/ML, SQL",3,,Not Placed
+7.59,3.0,CSE,"Python, Java, AI/ML",4,7.71,Placed
+7.56,2.0,AIML,"AI/ML, SQL",2,,Not Placed
+7.67,0.0,MECH,"Data Science, SQL, Java",3,,Not Placed
+7.91,1.0,MECH,"Java, Data Science",2,6.71,Placed
+4.78,2.0,EEE,"Data Science, Web Development, Python",3,,Not Placed
+6.78,4.0,MECH,"Java, Python, SQL",6,6.4,Placed
+4.69,1.0,MECH,"Data Science, Python, Web Development",6,6.79,Placed
+7.24,0.0,ECE,"Data Science, SQL, Java",3,,Not Placed
+7.19,2.0,AIML,AI/ML,1,,Not Placed
+8.4,0.0,CIVIL,"SQL, Java, Data Science",5,9.69,Placed
+8.57,2.0,CIVIL,"SQL, Web Development, Data Science",4,10.29,Placed
+,1.0,CSE,SQL,1,4.7,Placed
+6.62,2.0,MECH,Python,1,,Not Placed
+7.76,3.0,CSE,Python,1,,Not Placed
+6.59,2.0,CIVIL,"Java, Web Development",2,,Not Placed
+7.2,2.0,EEE,"AI/ML, Web Development",2,,Not Placed
+8.33,2.0,MECH,Data Science,1,7.23,Placed
+6.56,3.0,MECH,"AI/ML, Python, SQL",3,,Not Placed
+8.13,3.0,EEE,"Java, Web Development, Data Science",3,8.53,Placed
+7.98,0.0,AIML,"Python, Web Development, SQL",3,,Not Placed
+6.1,2.0,MECH,Web Development,1,,Not Placed
+8.32,0.0,EEE,Web Development,1,7.53,Placed
+8.0,3.0,EEE,"Java, Python, SQL",5,9.6,Placed
+7.32,2.0,AIML,"AI/ML, Python",2,7.57,Placed
+6.32,1.0,CSE,"Python, SQL",2,,Not Placed
+6.21,0.0,EEE,"Python, Java, Web Development",3,,Not Placed
+6.58,1.0,ECE,"Python, Web Development, AI/ML",3,,Not Placed
+7.82,2.0,EEE,Web Development,1,,Not Placed
+6.1,0.0,ECE,Java,1,,Not Placed
+7.7,0.0,CIVIL,"Java, Python, Web Development",6,5.04,Placed
+5.77,3.0,MECH,"Python, Data Science, AI/ML",5,,Not Placed
+6.97,2.0,ECE,"Java, Python, SQL",3,6.21,Placed
+7.33,0.0,MECH,"AI/ML, SQL, Python",4,6.93,Placed
+10.0,1.0,EEE,"Java, AI/ML, Data Science",3,6.55,Placed
+5.62,4.0,EEE,"Java, Data Science",2,,Not Placed
+8.89,2.0,EEE,Data Science,1,7.72,Placed
+7.37,2.0,CIVIL,"Python, Web Development, AI/ML",5,10.62,Placed
+7.67,1.0,AIML,"Web Development, AI/ML, SQL",5,,Not Placed
+7.34,1.0,ECE,"AI/ML, Web Development",2,7.65,Placed
+7.71,0.0,AIML,"SQL, AI/ML",2,,Not Placed
+7.02,2.0,EEE,"Web Development, SQL, AI/ML",3,6.14,Placed
+8.87,0.0,CIVIL,"Java, AI/ML, SQL",3,,Not Placed
+6.68,0.0,EEE,"Java, AI/ML",2,8.11,Placed
+8.5,2.0,AIML,"Web Development, AI/ML",2,8.07,Placed
+6.46,3.0,CIVIL,"Data Science, SQL, Python",6,9.42,Placed
+7.13,2.0,MECH,"AI/ML, SQL, Data Science",3,4.62,Placed
+5.97,1.0,ECE,"AI/ML, Data Science",2,,Not Placed
+7.72,1.0,CSE,Python,1,9.53,Placed
+8.86,1.0,ECE,"Web Development, SQL, AI/ML",5,9.09,Placed
+7.11,1.0,MECH,"AI/ML, Java, Data Science",3,8.1,Placed
+6.97,1.0,EEE,"AI/ML, Java, SQL",4,,Not Placed
+5.92,1.0,AIML,,1,,Not Placed
+6.94,2.0,CSE,Data Science,1,,Not Placed
+5.37,3.0,CIVIL,"Web Development, Java, SQL",4,8.68,Placed
+6.15,4.0,ECE,"Data Science, AI/ML, SQL",4,6.75,Placed
+7.46,0.0,MECH,"Python, Data Science, AI/ML",4,10.84,Placed
+8.72,1.0,ECE,"Python, SQL, Java",6,8.09,Placed
+10.0,0.0,CSE,"SQL, Web Development, Python",4,5.04,Placed
+6.53,1.0,ECE,"SQL, Python, Java",4,7.72,Placed
+8.85,1.0,MECH,"Python, Java, Web Development",3,6.89,Placed
+7.48,0.0,ECE,Python,1,,Not Placed
+7.03,2.0,EEE,"Java, Data Science, Web Development",6,8.27,Placed
+7.7,1.0,ECE,"AI/ML, Data Science, SQL",5,,Not Placed
+7.27,,ECE,"Web Development, Java",2,,Not Placed
+7.33,0.0,AIML,"AI/ML, Data Science, Java",4,,Not Placed
+6.73,0.0,AIML,"Java, Data Science, Web Development",5,5.97,Placed
+5.59,1.0,AIML,"Python, Web Development",2,,Not Placed
+5.42,0.0,MECH,"Python, AI/ML, SQL",3,,Not Placed
+7.95,1.0,ECE,"Web Development, SQL, Java",4,7.11,Placed
+6.88,4.0,MECH,SQL,1,,Not Placed
+6.51,0.0,AIML,"Data Science, Python",2,7.07,Placed
+7.21,0.0,AIML,"Data Science, SQL, Python",5,,Not Placed
+8.11,2.0,CIVIL,"Python, Data Science, SQL",3,4.82,Placed
+7.41,1.0,CIVIL,"AI/ML, Python, Data Science",6,7.78,Placed
+6.45,2.0,ECE,"Python, SQL",2,,Not Placed
+8.61,1.0,AIML,"Web Development, Java, AI/ML",5,6.45,Placed
+9.02,3.0,MECH,"Python, Web Development",2,5.87,Placed
+7.77,0.0,CSE,Data Science,1,,Not Placed
+8.32,1.0,ECE,"Web Development, Python",2,8.29,Placed
+8.63,2.0,EEE,"Web Development, AI/ML, SQL",3,,Not Placed
+8.5,3.0,MECH,AI/ML,1,7.77,Placed
+7.91,1.0,CSE,"Python, Data Science, SQL",5,,Not Placed
+7.89,2.0,CSE,"Python, AI/ML",2,6.88,Placed
+7.8,0.0,AIML,"SQL, Python",2,,Not Placed
+5.94,0.0,CSE,Data Science,1,,Not Placed
+8.01,0.0,EEE,"Python, AI/ML, Java",5,8.55,Placed
+5.64,2.0,CIVIL,"Web Development, Data Science, AI/ML",4,,Not Placed
+6.29,1.0,AIML,Data Science,1,6.8,Placed
+8.7,2.0,ECE,"SQL, Data Science",2,5.5,Placed
+8.17,0.0,AIML,"AI/ML, Java, SQL",5,,Not Placed
+8.91,3.0,CSE,"Web Development, Java, Data Science",6,8.1,Placed
+6.89,3.0,MECH,"Java, Python, SQL",6,6.62,Placed
+5.87,0.0,AIML,"Java, Data Science, Python",5,,Not Placed
+6.92,0.0,EEE,SQL,1,,Not Placed
+7.32,0.0,MECH,"SQL, Java, Python",5,,Not Placed
+7.29,3.0,CIVIL,"Java, SQL, Data Science",5,7.12,Placed
+8.5,1.0,AIML,"Java, AI/ML, SQL",4,7.76,Placed
+6.78,2.0,EEE,"Data Science, AI/ML, Java",6,5.69,Placed
+7.6,1.0,CIVIL,"Java, SQL, AI/ML",4,9.19,Placed
+6.06,2.0,ECE,"Python, AI/ML, SQL",3,,Not Placed
+7.72,1.0,CSE,"Java, AI/ML",2,8.63,Placed
+7.2,1.0,AIML,"Python, Web Development, Data Science",3,,Not Placed
+6.34,4.0,MECH,"Java, Data Science, Web Development",3,7.12,Placed
+6.93,0.0,MECH,"AI/ML, Python",2,6.73,Placed
+6.99,3.0,AIML,"Web Development, Java, Python",6,10.01,Placed
+6.89,0.0,AIML,"AI/ML, Data Science, Python",4,,Not Placed
+9.24,1.0,AIML,Java,1,4.97,Placed
+7.09,3.0,AIML,Python,1,,Not Placed
+6.92,2.0,MECH,"Web Development, Java, Data Science",6,,Not Placed
+4.79,,CIVIL,"SQL, Java, Data Science",6,8.11,Placed
+6.17,1.0,CSE,,1,,Not Placed
+6.9,1.0,MECH,Python,1,4.96,Placed
+6.41,1.0,MECH,Web Development,1,,Not Placed
+8.79,1.0,EEE,"Web Development, AI/ML, SQL",4,8.13,Placed
+7.01,1.0,CIVIL,AI/ML,1,,Not Placed
+8.68,1.0,CSE,"AI/ML, Web Development, SQL",5,8.59,Placed
+7.27,1.0,MECH,"Java, Web Development, Python",4,9.44,Placed
+7.24,1.0,CSE,Web Development,1,,Not Placed
+7.1,1.0,CIVIL,"Web Development, Java",2,,Not Placed
+7.2,0.0,ECE,"Data Science, Java",2,,Not Placed
+9.18,3.0,CSE,"SQL, Java, Web Development",5,11.34,Placed
+4.53,2.0,MECH,"Data Science, Web Development, Python",4,,Not Placed
+4.9,0.0,MECH,"SQL, Python, Java",3,,Not Placed
+6.58,2.0,ECE,"SQL, Data Science",2,7.99,Placed
+7.22,3.0,AIML,"Web Development, Python, Java",3,,Not Placed
+7.99,1.0,CSE,"Java, Data Science",2,,Not Placed
+7.74,0.0,CIVIL,SQL,1,10.29,Placed
+6.76,0.0,AIML,"Data Science, AI/ML, Web Development",6,6.08,Placed
+8.37,0.0,CIVIL,"AI/ML, Data Science",2,9.1,Placed
+8.38,2.0,EEE,"Python, Web Development, Java",4,7.74,Placed
+7.41,4.0,MECH,"Java, Python, AI/ML",6,6.0,Placed
+8.31,0.0,MECH,"AI/ML, Java",2,,Not Placed
+7.51,2.0,CIVIL,"Data Science, SQL, Web Development",5,,Not Placed
+6.55,0.0,CSE,"Java, SQL",2,,Not Placed
+8.0,2.0,CIVIL,Web Development,1,7.92,Placed
+7.33,2.0,CSE,"Data Science, Web Development, Python",3,6.23,Placed
+7.2,1.0,CIVIL,Web Development,1,,Not Placed
+8.89,0.0,AIML,"Python, AI/ML, Data Science",3,9.16,Placed
+4.38,2.0,CIVIL,"AI/ML, SQL, Java",6,,Not Placed
+5.57,4.0,CSE,,3,,Not Placed
+5.83,1.0,ECE,"SQL, Data Science, Web Development",5,,Not Placed
+6.78,0.0,EEE,"Data Science, Python, Web Development",4,,Not Placed
+6.91,0.0,CIVIL,"Web Development, Data Science, SQL",3,6.35,Placed
+5.47,2.0,CSE,"Python, Web Development",2,7.27,Placed
+6.07,2.0,CSE,"Python, Java, Data Science",3,7.02,Placed
+6.21,2.0,EEE,"Data Science, Python, AI/ML",6,5.33,Placed
+10.0,2.0,CSE,"Java, Data Science, SQL",6,8.53,Placed
+9.27,3.0,MECH,"Web Development, SQL",2,7.74,Placed
+6.73,2.0,CSE,"AI/ML, Web Development, Data Science",5,,Not Placed
+6.78,1.0,CIVIL,Java,1,,Not Placed
+5.88,2.0,EEE,"Java, Web Development, AI/ML",5,8.92,Placed
+5.01,1.0,CIVIL,"SQL, Web Development, Java",3,5.64,Placed
+7.07,1.0,CSE,"Data Science, AI/ML, Java",3,6.9,Placed
+6.05,3.0,AIML,AI/ML,1,6.4,Placed
+7.1,2.0,ECE,"Python, SQL",2,,Not Placed
+5.36,4.0,CSE,"AI/ML, Web Development, Java",4,6.62,Placed
+6.32,1.0,CSE,"SQL, AI/ML, Java",5,6.89,Placed
+7.37,2.0,AIML,"Web Development, Python",2,,Not Placed
+7.62,1.0,MECH,"Python, AI/ML, Java",4,,Not Placed
+7.68,0.0,MECH,"Java, AI/ML, Python",3,5.92,Placed
+5.68,1.0,CSE,"Data Science, AI/ML, Python",3,,Not Placed
+8.18,1.0,CSE,"Data Science, Java, AI/ML",3,8.95,Placed
+6.28,0.0,EEE,SQL,1,,Not Placed
+7.93,3.0,ECE,"AI/ML, Web Development, Java",3,,Not Placed
+7.19,0.0,MECH,Java,1,,Not Placed
+5.62,0.0,AIML,"Python, Data Science, Java",3,,Not Placed
+6.84,2.0,ECE,Data Science,1,7.96,Placed
+7.62,0.0,AIML,"Data Science, Java, Python",4,7.3,Placed
+7.9,3.0,AIML,"AI/ML, Data Science, Java",5,8.69,Placed
+7.04,2.0,MECH,"AI/ML, Web Development, Python",5,,Not Placed
+8.96,0.0,ECE,"Python, AI/ML, Web Development",5,,Not Placed
+8.36,2.0,EEE,"Web Development, Data Science, Java",3,5.17,Placed
+6.9,2.0,CSE,"Data Science, Java, Web Development",3,8.21,Placed
+8.06,2.0,EEE,SQL,1,,Not Placed
+9.42,3.0,ECE,"Python, Java, Data Science",6,9.43,Placed
+9.45,2.0,CIVIL,"Data Science, Java, Python",4,8.86,Placed
+5.79,2.0,ECE,"Data Science, Python, Web Development",3,,Not Placed
+6.13,1.0,CSE,Web Development,1,,Not Placed
+8.91,2.0,MECH,"Web Development, Java, Data Science",5,,Not Placed
+5.98,4.0,CSE,"Python, Web Development, AI/ML",3,7.82,Placed
